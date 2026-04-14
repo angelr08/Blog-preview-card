@@ -1,0 +1,100 @@
+:root {
+    --yellow: hsl(47, 88%, 63%);
+    --white: hsl(0, 0%, 100%);
+    --gray: hsl(0, 0%, 42%);
+    --black: hsl(0, 0%, 7%);
+    --main-font: "Figtree", sans-serif;
+}
+
+html {
+    font-size: 6.25%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--yellow);
+    height: 100vh;
+    display: grid;
+    place-items: center;
+}
+
+main {
+    background: var(--white);
+    width: 90%;
+    max-width: 375px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+    padding: 24px;
+    border-radius: 16px;
+    border: 1px solid black;
+    box-shadow: 10px 10px var(--black);
+}
+
+figure {
+    width: 100%;
+    height: auto;
+}
+
+figure img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+button {
+    width: 73px;
+    height: 30px;
+    font-family: var(--main-font);
+    font-weight: 800;
+    font-size: 12rem;
+    background: var(--yellow);
+    border: none;
+    border-radius: 8px;
+    display: grid;
+    place-items: center;
+}
+
+.published-date {
+    font-size: 12rem;
+    font-family: var(--main-font);
+    font-weight: 500;
+}
+
+h1 {
+    font-size: 20rem;
+    font-family: var(--main-font);
+    font-weight: 800;
+}
+
+h1:hover {
+    color: var(--yellow);
+}
+
+.card-info {
+    font-size: 16rem;
+    font-family: var(--main-font);
+    font-weight: 500;
+    color: var(--gray);
+}
+
+.avatar-container {
+    width: 65%;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.author-name {
+    font-size: 16rem;
+    font-family: var(--main-font);
+    font-weight: 800;
+}
